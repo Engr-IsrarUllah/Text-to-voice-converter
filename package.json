@@ -9,13 +9,19 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@google/genai": "^1.33.0",
+    "mammoth": "^1.11.0",
+    "mime": "^4.1.0",
     "next": "16.0.8",
+    "pdf2json": "^4.0.0",
     "react": "19.2.1",
     "react-dom": "19.2.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
+    "@types/mime": "^3.0.4",
+    "@types/node": "^20.19.26",
+    "@types/pdf-parse": "^1.1.5",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "babel-plugin-react-compiler": "1.0.0",

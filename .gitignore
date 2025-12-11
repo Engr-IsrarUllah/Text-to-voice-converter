@@ -32,6 +32,10 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+.env.local
+
+
+
 
 # vercel
 .vercel
@@ -39,3 +43,85 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+
+# -------------------------------------------------------------------
+# Core Dependencies and Build Artifacts
+# -------------------------------------------------------------------
+
+# Node dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Next.js build output
+/.next/
+/out/
+
+# Production/Distribution folder
+/build
+/dist
+
+# Testing
+/coverage
+/test-report.xml
+
+# -------------------------------------------------------------------
+# Security and Environment Files (CRUCIAL for API Keys)
+# -------------------------------------------------------------------
+
+# Environment variables (ALWAYS keep these ignored)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# API keys and certificates
+*.pem
+*.key
+
+# -------------------------------------------------------------------
+# Operating System and IDE Files
+# -------------------------------------------------------------------
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VS Code specific files
+.vscode/
+
+# -------------------------------------------------------------------
+# Logs and Debugging
+# -------------------------------------------------------------------
+
+# npm/yarn/pnpm logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# -------------------------------------------------------------------
+# TypeScript and Development Files
+# -------------------------------------------------------------------
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Next.js auto-generated type declaration file
+next-env.d.ts
+
+# -------------------------------------------------------------------
+# Deployment (Vercel, Netlify, etc.)
+# -------------------------------------------------------------------
+
+# Vercel deployment folder
+.vercel
